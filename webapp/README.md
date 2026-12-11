@@ -8,6 +8,8 @@ Vue 3 纯静态前端。发布后不需要 Python 服务、数据库或 API，�
 
 ## 首次运行
 
+首次导出前先在本机设置 `EEBBK_ORIGINAL_NAME` 环境变量，值为需要更正的原显示名。只运行 `npm run build` 时不需要设置。
+
 ```powershell
 cd webapp
 npm ci
